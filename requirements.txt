@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-ollama
+langchain-community
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-dotenv
+requests
